@@ -1,0 +1,18 @@
+MODEL	Provider	CONTEXT WINDOW	Tau-bench (Airline)	AI INDEX	PRICE (USD/1M)	LATENCY (s) / 1k input prompt	LATENCY (s) / 100k input prompt	LATENCY (s) / 10 parallel calls
+Name		A large context window allows the model to retain more information and perform complex reasoning across longer interactions.	The model's results on benchmarks evaluating agents in realistic travel planning tasks involving tool use and function calling. It measure how well it interacts with tools and APIs to solve complex travel planning scenarios.	Index that combines a comprehensive suite of evaluation datasets to assess language model capabilities across reasoning, knowledge, maths and programming.	price per 1M tokens	The latency to obtain the full result with a 1000-token input prompt, which is typically used for applications requiring a short context.	The latency to obtain the full result with a 100 000 token input prompt, which is typically used for applications requiring a short context.	The latency to obtain the full result from 10 simultaneous model calls using a text prompt. This measures how well the model handles concurrent requests.
+GPT-5-mini	OpenAI	400k	50%	68	$3.44	40.99	90.05	41.22
+GPT-5-mini	OpenAI	400k	42%	61	$0.70	29.35	60.31	30.88
+o4-mini (high)	OpenAI	200k	49%	67	$1.93	35.47	101.10	38.91
+o3	OpenAI	128k	52%	67	$17.50	40.35	447.59	41.80
+o3-mini (high)	OpenAI	200k	50%	66	$1.93	34.29	396.64	47.75
+o3-mini	OpenAI	200k	32%	63	$0.99	15.57	393.28	15.94
+Claude 4 Opus	Anthropic	200k	59%	58	$30.00	11.53	20.36	12.07
+Claude 4 Sonnet 	Anthropic	200k	58%	57	$6.00	20.6	35.97	20.12
+Claude 4.5 Sonnet	Anthropic	200k	60%	53	$6.00	7.60	10.91	8.34
+GPT-4o (March 2025)	OpenAI	128k	40%	50	$7.50	3.32	10.65	2.90
+GPT-4.5 (Preview)	OpenAI	128k	50%	53	$93.75	7.30	55.77	8.13
+GPT-4.1 mini	OpenAI	1m	36%	53	$0.70	3.30	5.19	3.41
+GPT-4.1	OpenAI	1m	49%	53	$3.50	3.1	6.33	3.13
+Mistral Medium 3	Mistral	128k	30%	49	$0.80	9.51	55.63	9.40
+Llama 4 Maverick	Meta	1m	30%	51	$0.37	9.22	11.53	10.06
+Llama 4 Scout	Meta	10m	36%	43	$0.27	15.43	17.10	16.14
