@@ -4,14 +4,14 @@ with open("README.md", "r") as fh:
     long_description = fh.read()
     
 setup(
-    name='PickYourLLM',
-    version='0.1',
+    name='EmbedSelection',
+    version='1.0',
     author='Ilias, Hongliu',
     author_email='ilias.driouich@amadeus.com;hongliu.cao@amadeus.com',
-    description='Pick Your LLM: Intelligent, Use-Case Aware LLM Model advisor for Optimal Performance and Cost",
+    description='Embedding selection: A tool for selecting the best embedding model for your use case',
     long_description=long_description,
     long_description_content_type='text/markdown',
-    url='https://github.com/AmadeusITGroup/PickYourLLM',
+    url='https://github.com/AmadeusITGroup/EmbSelection',
     packages=find_packages(where='src'),
     package_dir={'': 'src'},
     install_requires=[
